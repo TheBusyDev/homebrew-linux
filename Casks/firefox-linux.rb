@@ -2,521 +2,521 @@ cask "firefox-linux" do
   arch arm: "aarch64", intel: "x86_64"
   os linux: "linux"
 
-  version "161.0"
+  version "161.0.1"
 
   language "ach" do
-    sha256 arm64_linux:  "a7be3d7e8c27e7ac939046d122c8dcaa3ac9721dd8009a964353cb0422d16a61",
-           x86_64_linux: "fb7e0b25e6f6d14227e09b90444cde405dae20b21c3a1c72d2a72e1e34c48843"
+    sha256 arm64_linux:  "24f09d58aed1808c7aa9366b581b2d19693f25370c87fe234bdbaa450e11e0ed",
+           x86_64_linux: "18f6b34b9c0104636147e197acc4945de7c601cf3c5b6d37c8c2dea7bc335bf1"
     "ach"
   end
   language "af" do
-    sha256 arm64_linux:  "9b62b64f1d0798023d3f14c6e1bdbc37b0fe3ce8d52af60f3f987c461df010fe",
-           x86_64_linux: "4e93b8137e7499df808faf3bde39e3818c04c893819c565584cde047caa15144"
+    sha256 arm64_linux:  "171e8f6e43976caca0d2eadc1a8d00f16460f389f1ae7a3568c718de2eaefe18",
+           x86_64_linux: "b3be756849585f075555ff4c95684c1045f6d78129a5f26f7dd0521f11692f2a"
     "af"
   end
   language "an" do
-    sha256 arm64_linux:  "cce702a600233505ef471fb39e0b7d7fd72ed8e4e621cf6092b988cb44e986a9",
-           x86_64_linux: "b012345dffe46fcfc3cf9d4b72f93aad461574904c83dc7cbad1365e61ed3112"
+    sha256 arm64_linux:  "48500f3a2680b9aff667ec1a3e06ed9cd1568504814434b0e3bb5d7c40a64618",
+           x86_64_linux: "6f19bc8610213b97c435d9aec340752386604f4534112a523482af2b7e52494b"
     "an"
   end
   language "ar" do
-    sha256 arm64_linux:  "6b1d0d7180391e76fb50d7437b4f12d24d9d42c86f87d2f1bacc4529ce8015bf",
-           x86_64_linux: "6256fe399c7250e6f83d5f1c0b61f2488520f7a6f2de66573bd2d5128c403fe1"
+    sha256 arm64_linux:  "b74d6bacdb235789264d52ef10cc46a2ae7c680f771b86e4a5a1ffbbd91fcd2c",
+           x86_64_linux: "0ae71f95369201c784a917eafa9bc72088a8279cc0f9d247744a508b7b2b7dbf"
     "ar"
   end
   language "ast" do
-    sha256 arm64_linux:  "67527a1d937bb15bd4bf8167a7ea208832db86640e86a070a1ee2ee17c419ecd",
-           x86_64_linux: "e75b275655e675a933dc66ab04a57b3283fa6b33fda9d1ae3c2c771974fe5a6c"
+    sha256 arm64_linux:  "0280d86cf51bbbb02be16b7f2099d2c0f04e294bdca1bcd6af896a930098c8c1",
+           x86_64_linux: "f402d04d13b47901d903ac6d0976cd8becb7ee1610358d82731027cf9aaadfc4"
     "ast"
   end
   language "az" do
-    sha256 arm64_linux:  "2f73cd3bbfe92f5343038586f5c71533b5cd0db8d870954a8f7f4e78744b5ee8",
-           x86_64_linux: "f1a014c27457ad1bb8660894a6e87b99e9a389e5926302e32fc5ab7358dc31ae"
+    sha256 arm64_linux:  "3ba0728f891405de43dfe6d1ad9fc097f0b6a329ee199b68d1a97ba82f07be03",
+           x86_64_linux: "fdf5a4123d3a04c298432d828870011a9d20cfbe18f6a35e447dc1d48c424562"
     "az"
   end
   language "be" do
-    sha256 arm64_linux:  "15541d149a1add303a06efbfc09cf7e344dbc18625f7ffa8b47e6610a1b405c2",
-           x86_64_linux: "acf3ae42c469b5765981594a983454e8a5512a1521188a727004b01d42561d1d"
+    sha256 arm64_linux:  "52d08d0f15fd18b41aa9d5abc4d58d37600bf4b90bb6854168bab0e5c04044a8",
+           x86_64_linux: "49b6dbf7a1bbacc1bda84e0b11db811eaae5175f25346067b250879684fb894e"
     "be"
   end
   language "bg" do
-    sha256 arm64_linux:  "eb2c03a9f730f45e8f69a74b96d87d5c214c04c585161d2c278434286021377d",
-           x86_64_linux: "160ee33703e24667449b18b21e7a8012dbdb6d186ad6a5238df6d73eb157c69c"
+    sha256 arm64_linux:  "e98c630c349025600ddd46e7a1ea140c5787684a2e39b3d4158837145996ff53",
+           x86_64_linux: "09614f80e6b63c71d650052d1e40cbd1cb70ebadf48e808a806917e3b71722e3"
     "bg"
   end
   language "bn" do
-    sha256 arm64_linux:  "125079bda56b73fb365cd2ddcc1758fb9d90dbd69bfb011f2c9ef435623c302d",
-           x86_64_linux: "596a2ed86faab149828c8942a9ba7cb46f89155555d499395359f7574c7eedd1"
+    sha256 arm64_linux:  "40c87d083d3c73b9b7b71e4f3ac5f50125de73a5ec4b1db999ec6b894add797a",
+           x86_64_linux: "ce943a035376307b4155d55b473619c13487772cf9ee1543facc51e7e1f28c02"
     "bn"
   end
   language "br" do
-    sha256 arm64_linux:  "e3be1deb6f4202357299338e96d8c8424ad3a5017ad2dc2d50e407bfc17ce034",
-           x86_64_linux: "357451cbac50880cd27f7118dcf6b1f95919a804dea9914dd9d20f43a1c003f8"
+    sha256 arm64_linux:  "2417166a0aab7f54cb2851bf24ddb7f882f9bb61800454ffed70e1cc1f89154c",
+           x86_64_linux: "a23beb7d28a725d94ff8c6952731af52f1997c5321f78f1b776798ffd5ee8a3d"
     "br"
   end
   language "bs" do
-    sha256 arm64_linux:  "550d53e3f2a3ae92235675feab1c099d80672235cb6f72d3d3c2f7de3ad1b86e",
-           x86_64_linux: "aa024bec5900adf48eac6a717e3a26bdc59902b4203896fad70c349c1505f180"
+    sha256 arm64_linux:  "da9d72162f4f6538634b90c3b14afeeaf4deaed2cdb4355d7694fa9029a13aaf",
+           x86_64_linux: "fdbf1f26940365c892b15c9f6d057045f186c7783fe2cb4b99c50c03d77412ec"
     "bs"
   end
   language "ca" do
-    sha256 arm64_linux:  "dfde7215ecd27a125fb9d360785b1500c02805bcec9eeac5fd0a472bb37e6e9d",
-           x86_64_linux: "e1b76a37f449b89402d500e23b15c6262ffc39d63957f9d282e42f4e05ac682f"
+    sha256 arm64_linux:  "7cc480cb4d77d5ef8e91edefa81ceb290b75f6f93338dc254f6ed7428daf04a3",
+           x86_64_linux: "d3195f3731c227c7c9e4a875b65c5a802ce00679633fbe764f7cd920a0c231bd"
     "ca"
   end
   language "cak" do
-    sha256 arm64_linux:  "321961c9173e42c01332a2a4fae77d6d6c1afad3f18260d7e1a66e95058ba737",
-           x86_64_linux: "b1ad8cc5d3d7cdff08c70da4ced4d2aa8e118e8ed4b3627877f3bb410593b049"
+    sha256 arm64_linux:  "4df8805b7fe3819ac063ad9be9443ef77cd355dba80dc2b3f92d96fbeadb2e4d",
+           x86_64_linux: "402ea0f7f6c7238a34f7f19b6b29b6e86c7c65cea5cd3eee34918cfefb7b58fd"
     "cak"
   end
   language "cs" do
-    sha256 arm64_linux:  "d0298d1f4581515618fc153c4eabacff1ecc08b2de6aaa3de4d13ed4d479a46a",
-           x86_64_linux: "15b19d4f52c7831e6e8abd0870e28bf5e95247529df3ad27dac2de883ce2adda"
+    sha256 arm64_linux:  "0cefbbb7a9ea7055fa4681f1f4442d7e6e2bac66e4f96bbd30c82d0d1c7f7d81",
+           x86_64_linux: "095fa6539cdbfd76420b817f0cef6c78c6c934489c390abafad470b9fd9296a5"
     "cs"
   end
   language "cy" do
-    sha256 arm64_linux:  "009cf2800fd9029672c8bf7348144815226f99251c41fe16f15fc997db286770",
-           x86_64_linux: "5ecd3aa543a0ccc99ae2e2cddf46bfde42fd85e1ce4b473b8079e24b3e07e71a"
+    sha256 arm64_linux:  "1bea1e38a907bfead26ddab6a9f045582c992008cc72d02df2ff76537f80d584",
+           x86_64_linux: "01180edbf43c8d60c852d30ef259df29b3323b8443224cd91231b611d63138e4"
     "cy"
   end
   language "da" do
-    sha256 arm64_linux:  "3e26dfb9120245bcdd6a4c2e4008c06152178d79863eef55278557c55d7d4935",
-           x86_64_linux: "6c8573fdb9d055ad7e933be1830e8adb34a15204339a9efcf0380c019caffbcc"
+    sha256 arm64_linux:  "88e6e5fe66a1299a254e1936c4b925692d37542737d19cbd3fe9fe0206fa91a5",
+           x86_64_linux: "88cc017f36eb6e56545a36110c9bddee0502e6fe8faca41bf3fbc63baf4b0cee"
     "da"
   end
   language "de" do
-    sha256 arm64_linux:  "37e6cb4a99000b3bfbeb4564819c470dea8d3b0292687d431d3f067e949d5c7c",
-           x86_64_linux: "f156149ee72ea7f7e5415d76bc1e012423489733fc98707c35c1b494e009da86"
+    sha256 arm64_linux:  "4e8492f23265a85d217db330357239a7c2535fe0b512e8b7ca82266738429399",
+           x86_64_linux: "85a9083b17f0afa9be949103801b616a3d330fb0a9aa32fe68b9c0ea7344aa02"
     "de"
   end
   language "dsb" do
-    sha256 arm64_linux:  "b6beefb2258efc6cd4dbe1d1ea987cadd3a98362b80c7b891a19f6cdf49e99f8",
-           x86_64_linux: "b67013bce9ee9cf494003871450fb0ad5668830bfe82bf683151a3b414687cb1"
+    sha256 arm64_linux:  "1652745c24fb23f68db81a3ae9a531314cecbcbf8c24622467c5d9ff26a57e7a",
+           x86_64_linux: "a0d4fd6bc5e90d90da05117b28a20f0c9ded3bfb67f54b5b0d6df8e2e864b293"
     "dsb"
   end
   language "el" do
-    sha256 arm64_linux:  "fb6c087ea9b68193085c691c2d926441bbd42460b70108d6cf3af57018a931f1",
-           x86_64_linux: "04027efef19fd3c92c616aa3cce56c44c18b46e8300a81d813b728b7b56f7de0"
+    sha256 arm64_linux:  "d9935d82ea0ac6a16d848d5327d71764871f860233828ad7cc670d41411ae508",
+           x86_64_linux: "1b4409f7b91f7ab564644f1f762e94c0bf121544cc479cef770a2d2c0aa23db0"
     "el"
   end
   language "en-CA" do
-    sha256 arm64_linux:  "2834dca01f89c12ccb145097164905dc6cc71880f322c3c20ba9a6b739a5a869",
-           x86_64_linux: "c647d2c56402c13814e00ab237597332826c321cd80fd8c2451420df9556b67f"
+    sha256 arm64_linux:  "aec65db88bcca1af5dff16bed11c4c2d0643d9bb733379843bb8d372ebee5fcf",
+           x86_64_linux: "8046980e0ef94e257ccce189e820f83131400db748c84b264e6076b26a02d9b7"
     "en-CA"
   end
   language "en-GB" do
-    sha256 arm64_linux:  "9970379942a459929293da41b76923c19a7a9c7f502b7492e2e8e1a93a2f002d",
-           x86_64_linux: "c41a30596e3af42dff21deda5e3756ac3c6adc8dfd3a2add0bd3cba5cb170c7b"
+    sha256 arm64_linux:  "5f930770aaac7327fbbc162b8602f91471cfdf1727e9d0e7758ebe8b2cdef1a7",
+           x86_64_linux: "5e603b87b2a552a91cd3919acd715ddc745ce173dcc6d9c569bb9764a0fd4499"
     "en-GB"
   end
   language "en", default: true do
-    sha256 arm64_linux:  "b3c2992292efc4a2f7ab6abe2de0ba6e15a482d41813e469c255a2528cacf10a",
-           x86_64_linux: "3e9b1e5132d7b53b1ad968c7300281e90e6a0ef57d0656b1516202d686d25733"
+    sha256 arm64_linux:  "8823be72d0b519f73061d3010728d6eaf2be49ab5c28b310c59cd9efbd391a6d",
+           x86_64_linux: "9ea2b36e5d7e5d2b73893d632dee3a74a6d3f35216a2f609b938cb1a8f5f91e9"
     "en-US"
   end
   language "eo" do
-    sha256 arm64_linux:  "45503dae4a0ec6fb044b5ed088b65b7890db6f1db81ce6705dc1ae7ece005b7b",
-           x86_64_linux: "a1cc4696fca0012dd49b2805a92540199c191ef31fc66e0cac028d0a7b1bfff9"
+    sha256 arm64_linux:  "20af6bf6f624cb8e9a88e964f11c22219c52e53e74322e80f429673a02e72bc3",
+           x86_64_linux: "ca6371e39a6c9adfccd9c0048fa89b6427314d6d8b17377ac73593425744e55a"
     "eo"
   end
   language "es-AR" do
-    sha256 arm64_linux:  "3b147f0917a09dea06b7a9b2623bde17c6b676801307b0f579c9d4a1ae288fd5",
-           x86_64_linux: "13af2ebfaea19d0d182c2752d8ab8a033f1603af306d26d3d35607c744b2b40e"
+    sha256 arm64_linux:  "0ae8a16c727fb437fefbcb8763a0c0caa247a6bf4f858cdfac7214efaa7c04a3",
+           x86_64_linux: "f9f08d4a7ce1590f260e54af98993fa0fda544288a197bdc93f7f02afa943802"
     "es-AR"
   end
   language "es-CL" do
-    sha256 arm64_linux:  "ad6cb2fa0f72c49a1ae437c51daa10883837a7a4bf21bbf4caca373199e623d7",
-           x86_64_linux: "ff33b2bae960bc7728b949d0f098b362d79eefb81747547f1525988465ae956f"
+    sha256 arm64_linux:  "0f6de016d9c6e7b761c6713d26b5bd73297a9638cb414398c7379c1d38d25bc7",
+           x86_64_linux: "e609b87547cdbeb6e895651abf6f8ae4c59deeb5ecc225507ad684206f821482"
     "es-CL"
   end
   language "es-ES" do
-    sha256 arm64_linux:  "a93473dd5aba8e8303be7becf80a6ac07a6fbb0e90a610ddbf0b051b058b2c4b",
-           x86_64_linux: "44af006edc2df49bf727afa748407427578c7fa96ada1da9768a997fd930ab06"
+    sha256 arm64_linux:  "319a201b95a18e0a5cbcf5a06493b6644343afc8ef94b9b3c97a0b78f0c811ac",
+           x86_64_linux: "df1b919b35ac17e1bb39cc93c9aa78880c57e1e1a014de51eb35681a813a7fee"
     "es-ES"
   end
   language "es-MX" do
-    sha256 arm64_linux:  "96f55fbe18e29f0d78be0f82a77c18b6e966ee372378483773c42508497140c5",
-           x86_64_linux: "54788ac0b0ec56e1ec9e1fad4e885f5a1f7b4dcf9f66082b321b4ae80775340e"
+    sha256 arm64_linux:  "fffd37d6f383db1419e83885f7587fb5e42b475ab31299523c0e4a62d269c775",
+           x86_64_linux: "9efce0551c801ba8e711d1910199561863bc7839dedd1399d2640164c2780fa1"
     "es-MX"
   end
   language "et" do
-    sha256 arm64_linux:  "c87f82659e72fb5e5cb91e670d46fca1eb5235119a41b9873f82b2e627e0adfc",
-           x86_64_linux: "8a843fbac03881555bba17befc4408cbda8c332182798d36601d7483287ce8c0"
+    sha256 arm64_linux:  "a4bc94242217fba38c6c68d4e0a1a8c19d07e3d8f50a6ed5ae40f3172e106063",
+           x86_64_linux: "0f25a57ba711d2cb8c1a729395683e3b5407ce87e0b9a1116f8bafac9e889c46"
     "et"
   end
   language "eu" do
-    sha256 arm64_linux:  "cd99818510d2c23d02b175727ffa6b9954ba2e84fbf66eeb2bec75313f497bf9",
-           x86_64_linux: "c057d9a472be92b20167bc99e7c6a8092ba6bbfd4162490e19bf9b3dc8d51dda"
+    sha256 arm64_linux:  "b961d9ece2506924b6e485e20bd697e6ee93dd80d8e830ac6fbd0161b5e3ddae",
+           x86_64_linux: "da78244d5cd68681858c2878490cdd56e79a3b59097353f6fe0c66e558b93ef6"
     "eu"
   end
   language "fa" do
-    sha256 arm64_linux:  "3145706847c94a101f7433aed8b64733c0b83f85be3be64c08456f8fe42649c7",
-           x86_64_linux: "f024dfec64214336ea9c72e3dbeac22019566dfb903ee688071447c6373cf794"
+    sha256 arm64_linux:  "e5bb2352c5cee076fa121099a840b918e3b40f86ee40315b9b16bb65df1dcdd7",
+           x86_64_linux: "b0d51272293aa1ce689bd9c2f8a5e25a1548cdf321a5c431a42b0b66f637c33a"
     "fa"
   end
   language "ff" do
-    sha256 arm64_linux:  "a5da3d66a186bc648f6e96ef0bc9931d5e367e93bad67f017bb841248e29cbf2",
-           x86_64_linux: "f8b5e335cc9c8b2f02dd0b8ef4ebe74ccc8fef2d50a80e5bc0b6fe8582ccf4e8"
+    sha256 arm64_linux:  "998ab823686738b0e0183d1e1c2a0e824222bef6b0d3594add3b4ee4050a01af",
+           x86_64_linux: "9d040b65b13a7266e1f7dac61ed3933e4b417cb2bf9ee2c9ed558f0ff02b4e1b"
     "ff"
   end
   language "fi" do
-    sha256 arm64_linux:  "7dd538df4648a80a8c519e89222c5a02b9f16de89775b8714b5f16a2ee9bb2d0",
-           x86_64_linux: "4de3e77e7ae44cabb5fa932613cf9b6e7451782d3d00f684e55bdf9c578786b8"
+    sha256 arm64_linux:  "7a5553578f0ffd7952813a7a2d8a4da46b7eedced055e7e88cad13c4a9776b77",
+           x86_64_linux: "ad9da1ec813c89e20b45fb3889bb7254cc5a769fb0cb64396939a204ed1e0bea"
     "fi"
   end
   language "fr" do
-    sha256 arm64_linux:  "adab8c54fda5cecb6a85c649372eade31e1e253eba4cc1a4e19e5f94b03a45d2",
-           x86_64_linux: "2d1fc53b68c9364e9c8ab90ec391ba890ed480eb8d7242d5df0fe7d7855318cd"
+    sha256 arm64_linux:  "1c0ed853666321a7ef27e269f2d327ac62f62d1a0c42b094a092642b93ec8043",
+           x86_64_linux: "0be41efda8eeb88a18142243f29cce70278f8061f0826b03dff5dd0d20539863"
     "fr"
   end
   language "fur" do
-    sha256 arm64_linux:  "3bbff46116bb4ffdd0d2f20c42912b0afc5bb2f2278e577967491430fc44c418",
-           x86_64_linux: "471504c8a918d07bc376243cfa12d0f82ad44803f7e9e85443a6784ac3f673a8"
+    sha256 arm64_linux:  "698ae3d20bddf1be289f61a23a8b2c54c76e7a92e1a8483147f20de3deb175bc",
+           x86_64_linux: "8ec7ea09466d4f8e11a3533565ba98d42871425976844e28bdc957bf87831ff4"
     "fur"
   end
   language "fy" do
-    sha256 arm64_linux:  "3be46198cfc327e0a2d81c3ceb2e5e46e30d158df7576a0122dc36b4aa2dac58",
-           x86_64_linux: "8faa61ef3f89c702b99b064ff74f6420ff2c6acb332b0cb07ee9fc701c3f4d33"
+    sha256 arm64_linux:  "6d46f3c23443d347eba921e5c45a3e96a77ae30a8d9948210179304db29421da",
+           x86_64_linux: "873b34bd300a9ddb448ccf3620cbd779b85e284986be8b0a3b7143d3e6f53e53"
     "fy-NL"
   end
   language "ga" do
-    sha256 arm64_linux:  "144f99c8e052780b85366aa591725a5e1370d73f260ee6bdd83567bd40e8e80d",
-           x86_64_linux: "dcfdd609b1b0aab402277383dc771f4dbf0e9b9a79e2c7d1f0dfa765cbd26779"
+    sha256 arm64_linux:  "87b2f8157f89da005a3c7b2b366671c425553c5fb80821b02460bdb8685078dc",
+           x86_64_linux: "a686af85ea4458b5bf5b4c286b958bf7ac3eef8a6a25710aaefc7c58bc9ac647"
     "ga-IE"
   end
   language "gd" do
-    sha256 arm64_linux:  "8be0e25173bdc1f82e5f5a02d9c84e2b9c39bc8ef2b31502340fafb8c641f186",
-           x86_64_linux: "e80262d1abab5da466b71ab9ccb2a7393ebd14269779b7c247a192d6bd25cc7c"
+    sha256 arm64_linux:  "3e8f9f7ef45840b6ea8ab937d4667c0c6f7e1102d876513f5190a01092dc40a4",
+           x86_64_linux: "0c4bf5ffc1085c099d55420841c452c4c377116ddce949fc5b0f5a556e63cce1"
     "gd"
   end
   language "gl" do
-    sha256 arm64_linux:  "833d71da61a9a8899dd80961bbc916a814a24ab0b0e182b7ae4ab903aa153a87",
-           x86_64_linux: "c5eb9ca205c9ab04f092d5761748ee142bd08a0124e2e16d290e7a0c0fd0d3bf"
+    sha256 arm64_linux:  "0f817c687ba158e058256877ebe5922aea29c9ed48899b4dced0bc96e2759e36",
+           x86_64_linux: "7f2be2964f5094e3af1520c53753cc43cf1a99057ef6e47dcd0013f59358a7b2"
     "gl"
   end
   language "gn" do
-    sha256 arm64_linux:  "f02144543fa5127edb9be1580e07ac9dfd43958ff5cab2e9423f52e652092883",
-           x86_64_linux: "f3fe561424522b2ed480d8ddebf51bf3db594eaa412efb5d14217eae1578b959"
+    sha256 arm64_linux:  "fc9905ce8a8b7133f4d71aa0e2bbd751be29f642af164b00d6a22e4f0ff85353",
+           x86_64_linux: "bdd299a5c7e366cd0c998a1f7e912000b60b4b771b8550b60cb2e71284be2846"
     "gn"
   end
   language "gu" do
-    sha256 arm64_linux:  "023be94bc8045cd9ae417cf7ca805cd9c75a52fa0c145e2052a7296886fdf6fa",
-           x86_64_linux: "cba0fc30e027edb2a4d964cdf299360b98c110f58dc791881b3b16264d8d36f0"
+    sha256 arm64_linux:  "5e80762a57de876a09434353266954fcacc10152aa4d8be469cb909ab70ec427",
+           x86_64_linux: "d3c8a07873bf1b12c148c554a3be6dd01cf1870753f4045e936826ba0047edc8"
     "gu-IN"
   end
   language "he" do
-    sha256 arm64_linux:  "abe8ee5d243cf6fd911817bf033835da448c7be07c7a96e6d16ad7c85559cffe",
-           x86_64_linux: "fdb09e28cabc78b7b4a5ab16786c559c756368dc91eeae6e6434d92bb5620117"
+    sha256 arm64_linux:  "ebf314ae16d453ba500506ebb98ae937727d0bf793744b95e36b05395865ae0a",
+           x86_64_linux: "cdc128aedb0ca22745ccdeefaa32c478f0b1910d912b1ef381a5b49300c4217c"
     "he"
   end
   language "hi" do
-    sha256 arm64_linux:  "05986e88a18ed987ffc49ca7a3ba8b2b992f866de19ddf89edb517fa26c49a8e",
-           x86_64_linux: "967677538b77af441434b52ee6c8175fb2f8037554584e5820316dcd9c8dfc1c"
+    sha256 arm64_linux:  "13fb9e3a1a96fb23bf0b82492b747cdf78e414e7c9faa98328514357cab7d5c1",
+           x86_64_linux: "63a596ec2cbb2b2aae3c4a9a076af310c898203645429a9003b028272c69af26"
     "hi-IN"
   end
   language "hr" do
-    sha256 arm64_linux:  "b4102949ad3d1716ba4f3e52e7e212553bad20171574af48f4ab6ceecac074bb",
-           x86_64_linux: "1705d077a85ad6f6c724dbe4af5889d88d7e32635485369b66244cf63a736c17"
+    sha256 arm64_linux:  "db082de591753b228360b5e89064eb52941cda06ae28223cf672a9e5ae0a4599",
+           x86_64_linux: "c4dea3467d0d026628445fc396f6fcdf7577db4a2053ec48e526ef17979fc98a"
     "hr"
   end
   language "hsb" do
-    sha256 arm64_linux:  "d95306c3174dbe83029cd1fe1d63af3bee7f6d79717f9fe2ca735fddeed83f31",
-           x86_64_linux: "03e7b92662ea4a4c110aad9f9299e22fe6493f5e1fcffa0e4556ce44455bc98d"
+    sha256 arm64_linux:  "1108ac3f16b9f9be56cafd221226ee93dd560e53636a55ed08fb73baa087a212",
+           x86_64_linux: "546704e5a2a3a0022e6edc61166ce9caf27ac0b18c4d24a684f82fe6f7c16a20"
     "hsb"
   end
   language "hu" do
-    sha256 arm64_linux:  "d881cb072854a12689715b6f589f06abc940189072ae37d9634a6d541788d051",
-           x86_64_linux: "5cad1449e851eb9781944b23bf8db10066cea3d9f49ddd69b41265f9f2573110"
+    sha256 arm64_linux:  "be075819e68a1e78e5730e0f986fa40d396a9f5bbf7ca5ad95082c7492e8b5d5",
+           x86_64_linux: "57bcb9ca8532f316680b6306824b0e5c045bb905c1d8012eefc1907896a0f491"
     "hu"
   end
   language "hy" do
-    sha256 arm64_linux:  "6ae4ee2d881fb15eb3d58c944d42e063e0b1d622dc0819e326cbcba65107b92c",
-           x86_64_linux: "08c388ed51474f7fc4c0d873f2e555484e96afb0bf16f53485af01d7eea999bc"
+    sha256 arm64_linux:  "b1b6002cbc1118d10e4c0f3e2fb9ded7c2daf4b138e80e243628ae940f9abaa8",
+           x86_64_linux: "11e906b9d646341de402f2563f644d8b98371220a281e4b9cf7ce9e037391cb8"
     "hy-AM"
   end
   language "ia" do
-    sha256 arm64_linux:  "ef3668237d7a07ed0fd8ef9d354391ffe48b8fb0bfec2e07f7e93f317e7761e7",
-           x86_64_linux: "e1eb1de0d2e635959e9fdd32602a9067c25c07cc8f70155e5676cbd4b4116ee7"
+    sha256 arm64_linux:  "4d9b871bda073fd3a6575579121940d8fa60ea39a4ab2266f9978e368eb07e17",
+           x86_64_linux: "74966d084ebb87bc01daa35293056bd5ce037f166d0cb7c33a85c32ad59327d9"
     "ia"
   end
   language "id" do
-    sha256 arm64_linux:  "89a3d9f2976b6956d385ba1385482ead4a3c0246869f671beeb2ece4c03ce521",
-           x86_64_linux: "5ad51bc5374acde5f304710c7f2ee6400f53dc0e9101a2d1363ef0cf256f2d05"
+    sha256 arm64_linux:  "27ad1a513426beb6f4cb8312bbecb757fc5b1819df81118183838e82683c1911",
+           x86_64_linux: "79b2fe90b2340bbe7b7d0ec5a6adc2093c951a36a425b5853cf9ed7fb7e5da17"
     "id"
   end
   language "in" do
-    sha256 arm64_linux:  "05986e88a18ed987ffc49ca7a3ba8b2b992f866de19ddf89edb517fa26c49a8e",
-           x86_64_linux: "967677538b77af441434b52ee6c8175fb2f8037554584e5820316dcd9c8dfc1c"
+    sha256 arm64_linux:  "13fb9e3a1a96fb23bf0b82492b747cdf78e414e7c9faa98328514357cab7d5c1",
+           x86_64_linux: "63a596ec2cbb2b2aae3c4a9a076af310c898203645429a9003b028272c69af26"
     "hi-IN"
   end
   language "is" do
-    sha256 arm64_linux:  "fb720a67eec9d4b1ec8b99d1a000551caca027024970ec05c60dda76371a3f07",
-           x86_64_linux: "addbd52915b263b331cc9d58fb662ce4bdd866a82af166473db5fe55a321e2d7"
+    sha256 arm64_linux:  "768da1bae31386ef8f4f22aeac9bcb7f6888fd160036f50e5025fcaaf3b745aa",
+           x86_64_linux: "3ec4b6d1e2278204ff6e63331be77b75449a8bc9a964fc4fd156112295f90b34"
     "is"
   end
   language "it" do
-    sha256 arm64_linux:  "ced9eec792b1c0b5257bbf1dac67006531032e54e34f2e9c003c480b33471706",
-           x86_64_linux: "edd41ee82c1842b729fdd12de302295cb79d6f6e3ee58304493e5cce3e0d5f61"
+    sha256 arm64_linux:  "2f805da96be6fef55daf2719da862bc202bd911347e7da8679100b81ff037a57",
+           x86_64_linux: "bae87c9f11b462641524bc6601530e4167cc5d1666374e9730eaecbfd5cd9e38"
     "it"
   end
   language "ja" do
-    sha256 arm64_linux:  "fb8af9d1da86e617dff0fd3a6a7e3970e154a1e54f6cdcff9c701a3c417d35bd",
-           x86_64_linux: "0e9a8cff37d9a6ad1bc9d7220101fb54e1b2a021790afbd65db5e10785f19736"
+    sha256 arm64_linux:  "782a610f5f0881fa65f05627db8795c3b7be82514ee8de666b8e09d5539b2b85",
+           x86_64_linux: "170f29c44e8f2d4929e7b3e082220860a9753d8848ae42a37aa93856288d34a7"
     "ja"
   end
   language "ka" do
-    sha256 arm64_linux:  "1767c5096e09d36ead3fb01793e43a051b0770a427d6e88ed00a2cf7353a8b53",
-           x86_64_linux: "20824f7795c54c44689f31d837a55a60f5a77b41498400314fc6dda2440ebf5d"
+    sha256 arm64_linux:  "6bf6c994fb1170a70483a6cc0949cbb0b5d94e0a8837be68efaa13ecdf6b50e3",
+           x86_64_linux: "111aedb6ab4b3736c13e3882994938d5b7160c5ad03a4cff3ca09c707ddb77a7"
     "ka"
   end
   language "kab" do
-    sha256 arm64_linux:  "0b9a1738dc78e11cedeb4ced895353289cfa43d3e726185b8a8c6a52c8ee7cb4",
-           x86_64_linux: "79ffdf1f6bc023d91ccff64696e4a9d6dfb91c5ce024a048d3233e55ee22b074"
+    sha256 arm64_linux:  "5d0edf4ea37f6fac8ead8ea3076487776a4b14731b1bcc06e15983101746c4d7",
+           x86_64_linux: "7ccee3af680944233683e6eecc2996f2dfa2372026504d7836daf9ca7bab7be6"
     "kab"
   end
   language "kk" do
-    sha256 arm64_linux:  "215c515cf4e859e1dd6e3f45fe179fd146ec5b3464e71bf0909153f30168bd92",
-           x86_64_linux: "1a7b902e121539d03122c9f9069589fe518223e6247657cf44dbdff124985fe1"
+    sha256 arm64_linux:  "f2d5288d69efcec9d673976746891ef35493d145ed4f91612b2bd6f2605cbac9",
+           x86_64_linux: "5b04a7fe84b53eb4ae24408b93eaabccd60dd156a7f419262f5a4ed70cedb69b"
     "kk"
   end
   language "km" do
-    sha256 arm64_linux:  "97588ca14f8cdb2bc449184a137e09b3853d6fdafb58af7701593b5c5bf5a038",
-           x86_64_linux: "9bea07e7d1b987351762439432d4b2b678972a58c1547027278a3956a22a7a27"
+    sha256 arm64_linux:  "5f82b8eb081529678baba0c8a13f92e7422c3b9395511fab18fd3c7845482a1e",
+           x86_64_linux: "8914279cc9dd3e6c1d17ef1b461c12c095215ee7e90c03e13061f8f011957f05"
     "km"
   end
   language "kn" do
-    sha256 arm64_linux:  "705800a3a863fb7cf54bfbf5e252201a33ed2460cf8dc9293fb21ab5f5c0c5ff",
-           x86_64_linux: "b50fa07d484e96edbcb7040c5c98f050f4679b10b1b09ab01e22302f1a4c8582"
+    sha256 arm64_linux:  "e1477ac90581fd8971f3f7d655312d792c3682020dbc4626f330d4ea9385354f",
+           x86_64_linux: "ddbb3397ebd50c22df95ee823a374d363b1dd2c63766eae1c29c5d6435b35575"
     "kn"
   end
   language "ko" do
-    sha256 arm64_linux:  "945eb9a278f3e55a3b620a8db540b7e7000982b435b569baa0f3436ef794e831",
-           x86_64_linux: "7d8d8970cdea7afaf2a98bc6c3dbf0fb6c00a4d498c7e6cdd00d9ca427412724"
+    sha256 arm64_linux:  "6ba743027110bf4ff016d2ccbb68724620301864b818627b4d13dbc880b3e0f4",
+           x86_64_linux: "62d5a124efc6ae705189af193e059256d879bc5cf73fe4b7515616df275559c6"
     "ko"
   end
   language "lij" do
-    sha256 arm64_linux:  "ccb7988483eda7d0603977e0e66c741fa96fc48558c46c43ec4f48881c1c0fd2",
-           x86_64_linux: "a8a45f5cd80d03d9af45257ca7ad0339b559f28a4981c0d37bc26cb24923c95e"
+    sha256 arm64_linux:  "d156316e92403d4badfd509dc664e6bdff54c38633c64a6a1f61af26f61ac600",
+           x86_64_linux: "4a976e123dbfdf48632102ed12ea56ba3048f74abe3c2ac7a1e1f4a9b6908c7a"
     "lij"
   end
   language "lt" do
-    sha256 arm64_linux:  "7e8e10f4ae52996e3ccbfbd5676302e470fa877bc058081776d1575c213683f6",
-           x86_64_linux: "a424a9c5f4e17460dd84c72cd2f25cbf7ce7f8c5c858282f3865ff42650c76ba"
+    sha256 arm64_linux:  "d0f1cf2c0aa077578d613c912f841001d57bc851e2c3d129b97172c6afaf4389",
+           x86_64_linux: "a56aa543c36cfb13d9f99307601b0d24490c59332c22172810252b92dd706904"
     "lt"
   end
   language "lv" do
-    sha256 arm64_linux:  "f9ae3ad25911e70144041eaa809a79f2815e8281b49a94227c2e3bf36327dbf7",
-           x86_64_linux: "1ae78667db1fac015c5fb5c81f13c295a3efb2b3e16151d22f6305f2a1883b0a"
+    sha256 arm64_linux:  "bf682617e14d699d5647d61ce7915a97ad336a822c7d1c57e2decd057d85d248",
+           x86_64_linux: "2bc33137c170c713b8813b5ad3614f1256acaca76c7b38ec08f02f957ad5b6f5"
     "lv"
   end
   language "mk" do
-    sha256 arm64_linux:  "9999428e3a361797fddea2c552f5d47eeff881c0368e88439555496d24031819",
-           x86_64_linux: "6ef8dcf069cce2274f7517540fc894f59c14ea265c43b5c0a4e19e3a6048cb30"
+    sha256 arm64_linux:  "7c9ec2644b8b43c2950e0d5151f638a05430cc86c41bf815153e6f15c75ee759",
+           x86_64_linux: "51f5a24c46d9d63bc95b2ba1bf0327a27d70d3deb0968a3f8a8adf215326263b"
     "mk"
   end
   language "mr" do
-    sha256 arm64_linux:  "36b6a0446c0800985d2f4725db1191d57ea5997557e843d47ebf667ea1e12b49",
-           x86_64_linux: "81cd6694b446ecc676a81222a78ec3cf54c4aac06613f76cbe9a93bfd06ccec2"
+    sha256 arm64_linux:  "19f081714d7065ec1b1f4d0eaab4cf88693445a9b5c59794e8ea61f3acd6c6be",
+           x86_64_linux: "1be3ea7503d4e7f700dd48d66e01e7389cc42335543f583c704371dc3338f31b"
     "mr"
   end
   language "ms" do
-    sha256 arm64_linux:  "1c0116a87e11290bee9b2bd0e8b58873f5d5d33bbaed7a3a1aa212b74f99378d",
-           x86_64_linux: "323002aaaeb72c83a6a031d2294c668161d848efa8fbbb767b9cc7eb466099b1"
+    sha256 arm64_linux:  "5f69dd53e573debf33d070b956eeed6201f1e74c7a3020c7536a3fe1935f674f",
+           x86_64_linux: "15001710a35fb6010a69750e45aa482e93eac5933d31e1bd9dcabdbf442b2aa8"
     "ms"
   end
   language "my" do
-    sha256 arm64_linux:  "5a7e3a614b08c440f8635dda053a253cc20ef2331580497180ddc92e91a5f06f",
-           x86_64_linux: "36bc906e66312d243fcf62319ef8c55f186627bb1e01950a7c7a1cc0c7dc8b71"
+    sha256 arm64_linux:  "615f2ddd837d20ae09c52effec01a05a968bdf5a2ae953cb25f153dff0cf611a",
+           x86_64_linux: "44c248204e2f4625c6923ee1097e1c62a687463aa52d39034275c6559381ba25"
     "my"
   end
   language "nb" do
-    sha256 arm64_linux:  "f47886b2900ae683425abd21b7d8aeb15d8930061384b4ee8ef9cb07f54d8b17",
-           x86_64_linux: "8d781f40e53bcbb9982f84d0937f0c209e67d6891675d6c8aed3cd29756ef32c"
+    sha256 arm64_linux:  "8d98b8c0e9f63629dc7fbb01b177a74059b081ab805bca14a6f97e6d9811400d",
+           x86_64_linux: "a633198c86d3f05e6813cbe0d98d25475038c277344c833924a98f8d76eb5f5c"
     "nb-NO"
   end
   language "ne" do
-    sha256 arm64_linux:  "4fd025ed554be68f8371d49ee410b187fc78208e8d62390a93472b2ec72ef866",
-           x86_64_linux: "d8c8bed4f01bacb2d28f7db9e780fc60fceb2edaddc88e353ccaf0bf0860a10d"
+    sha256 arm64_linux:  "be7e696f371dfa60070faab39ac334ad33271bb5b493547ec284a0eb1e51359e",
+           x86_64_linux: "b8987227a9aa5c649fd28977e020349115c67b33403611220f97763554380e2d"
     "ne-NP"
   end
   language "nl" do
-    sha256 arm64_linux:  "1460322d3c6faaf6e046a998d54e5c10b0f42220d001137892fa222f697df0bd",
-           x86_64_linux: "34cea97fda251b04f19dd556cd3cea659c9c326ab89f1e352db304b3fb3d1520"
+    sha256 arm64_linux:  "3c2c57efc87012b8765215dab2fd63ee322546b6e0bd0c2c628fb1e3dd6f7174",
+           x86_64_linux: "a933657a7df7835fd19a5dfabd6fa70a51deb725f87942efef189689566918e6"
     "nl"
   end
   language "nn" do
-    sha256 arm64_linux:  "e0f8f4cbeea4445a91b0c4596f932b9d5719afa5887b537252657427588e49cb",
-           x86_64_linux: "da566e08b56a53b63fe90149162f84a472f1cbf798932422b85287143201bd7d"
+    sha256 arm64_linux:  "f8e06bd5e0120af40f77778f1e6b7cdeb8dee7383ff9e7d4f2b7c001937f402b",
+           x86_64_linux: "6d16e46cc7efb82c62bde09a7127df7d1f87d0888ff792124b67882d18be9725"
     "nn-NO"
   end
   language "oc" do
-    sha256 arm64_linux:  "deeb1117d3b3addf6e62d0e2c30fa3217e5c2c8f0c270a631cbd9ce782538a64",
-           x86_64_linux: "b8959d9afea1806bab810495f64684bf5ecf2233a272f0e268c05be2e96090cb"
+    sha256 arm64_linux:  "a76c8b22658c8cd961f2f1e4b5dd7a564be8fb286dd43658ac4e6a114bd9d4f5",
+           x86_64_linux: "6cea5e9485a755be9526d9f5cebe088bc682cf5afcd036a0ae5369cbc9cd0052"
     "oc"
   end
   language "pa-IN" do
-    sha256 arm64_linux:  "9d4f829f5ad91704c09281ca58c68e7e5ecfda045582ef0ff11b34152d279e17",
-           x86_64_linux: "80ac50f51493de4dea9e3f2a3a55cd0df8eb23bac80aa7246ce09646d6f978e3"
+    sha256 arm64_linux:  "f15183c4a2e7d3d5bf46b1c96bd1f4f0ad04b97a3d94798ddda84d3c19ee438b",
+           x86_64_linux: "c09ed5dbdf103bdf0bcd21fb8500bde1ee026de0b53a6655aecd6a99fa4e6548"
     "pa-IN"
   end
   language "pl" do
-    sha256 arm64_linux:  "87f37e96f35f89410eccea750e88970e1bd491beb596b76421c8949890129922",
-           x86_64_linux: "44bfacf83135169589ae4e1a2e7e77d792b66d17c02a3a0449a69b370d509d38"
+    sha256 arm64_linux:  "ac6184a519a758151110a5bbaef4300e97f8ba8b9f445f1500e21d28aabaf7d9",
+           x86_64_linux: "e664e4711b0bb37aecf66f63884481b123b2e611f3c6f0b1b62d4d51040cee08"
     "pl"
   end
   language "pt-BR" do
-    sha256 arm64_linux:  "7528f61610a70f3c47a3337da7b95138e7d2d9dc03cf37e4bb7cf47d09bfc439",
-           x86_64_linux: "1400cecd31a70f7e2a2a7537b246a556f722a7bf20e8ba1291432db8ff994512"
+    sha256 arm64_linux:  "e3d3ce7f2e9288e1587f92238dbc04a5a392a604735126036c8dcaf8c8e42743",
+           x86_64_linux: "896f7b5fd3589ff430c7a54096bf85b452788ff96d4a758dbfcd9041b40274b5"
     "pt-BR"
   end
   language "pt" do
-    sha256 arm64_linux:  "580b0fe99d918126fa9dd7416837c28800054c21757b80816b5d0ce1811f8e2a",
-           x86_64_linux: "d86ca2782a50244cab3eef38f12a0539ec183cea06f832b90ac6fb0ad591ebbc"
+    sha256 arm64_linux:  "d66027ce843b5417ec384e4c7cc2ac229729fef45ef363b7297210e106af13ef",
+           x86_64_linux: "dbecb429cda2f6007c282299d23f464b2201db2aa5a08cc9ac79c2ea63cc8464"
     "pt-PT"
   end
   language "rm" do
-    sha256 arm64_linux:  "5d5365cc25cc5f706a32465b0fb79bd8ee8cce8550c8996a5afb415b36815705",
-           x86_64_linux: "fe858934ecb117fbcc9f922a9c958c6e21cdd4987d9bcbc78a7aa4a7096cf9f1"
+    sha256 arm64_linux:  "12980e43e0bd0593d9adb5634511f1cea5fa5e2ef3df7b0ef0ab05944452328c",
+           x86_64_linux: "30dcfc36d5593a8f63853c10fd496f4716a9644e88c1b9953dbcc551376105af"
     "rm"
   end
   language "ro" do
-    sha256 arm64_linux:  "622d7f6096f9557a07027de38f9a2442293c4d4aaf9ed550926a2489648b7ed4",
-           x86_64_linux: "b1507aabeab6e6db869c412124d04f103bbfe8699552d14ab917c07e11514f96"
+    sha256 arm64_linux:  "492c67ad06ace5e74353b950b8eccde363c14813ad0206eb22d6433e00c6b61d",
+           x86_64_linux: "7781f4d51290bd099072ce7f4ff93e67b6f292905398950d0086b9cdf6d9501d"
     "ro"
   end
   language "ru" do
-    sha256 arm64_linux:  "798c670864e32488de2c3c05b002a76b1d55d01c3a3676fe9a91ea5371c6ea30",
-           x86_64_linux: "29787dfc497affaec76b6cf8e6408f2a5e2abe885388d58f84efeca2ac6da354"
+    sha256 arm64_linux:  "a89caed8642747d8673deba156f6c53bff6dfa77c103549927172e12b5f79e69",
+           x86_64_linux: "256847d98c4f140154646621d6543c9d5df9fe883fc6d831b22d5bd61a9b327d"
     "ru"
   end
   language "sat" do
-    sha256 arm64_linux:  "4718bc7d585d5dff2688b2e60ed5f2f8c6d513ed952cb526c8599da2489294d7",
-           x86_64_linux: "e978315eb5c0a579010d25a63795de747497f34e6f4f404b8ba85243dc106177"
+    sha256 arm64_linux:  "2dce80a919fa6d889fa9680bb3894359e254c1e2e61e6789dbb93f3c795f86df",
+           x86_64_linux: "6ec0be00b4e261e4f95d0c8916c7e3e6df652685331f2a88c2b062de82cf9690"
     "sat"
   end
   language "sc" do
-    sha256 arm64_linux:  "fe4e6fa262a5902f16fefe618932b6cc6a6fd6a4d22b487dd1645b5a8c0ff401",
-           x86_64_linux: "52241a2b1bdfaae49565f63bd9231d61cada9da3549281900642666cce1ff615"
+    sha256 arm64_linux:  "6653fdfd2563635460ac3dac4517b151d3f6fe8b27e32c55065c31d4077d22d0",
+           x86_64_linux: "6a7734144957be18c87a068bc423371008bfc85b3f1f0638fc1d7ee6959f4400"
     "sc"
   end
   language "sco" do
-    sha256 arm64_linux:  "bfaabcf0fbcbe5d1e1b501c6cb967c4d7d67b315a2d652f86f21192f1f82f81c",
-           x86_64_linux: "6a654494b2f35cb73b98bc12393f8517ef3b42edb28356a329eb1fc879838e74"
+    sha256 arm64_linux:  "b5d1c73ad24ca2af818f0fa5303d8ae06271f638d7f660f5b11678f42878ab83",
+           x86_64_linux: "2935c2554a78e4d269f28d90471bf2935e830303328cbd3b1fed02cca2c4aeb0"
     "sco"
   end
   language "si" do
-    sha256 arm64_linux:  "307cdb5bbd510dd583253364db1bbdc8bd504e5eb7e0e85126fda476099e7cd1",
-           x86_64_linux: "8df3d544cb361043157babc79e3bd484accd2a620f806d728474a85e498b311d"
+    sha256 arm64_linux:  "d0dc406173bad16f339a3228ef7135d15db17baf8130c145f6cb76eac7284c18",
+           x86_64_linux: "557f11bbfecf99f618504026d2e1be0179ac55dddd77864eeab1d8a1c524e5b8"
     "si"
   end
   language "sk" do
-    sha256 arm64_linux:  "55872deebc07f7417f8880d2e43e46111844332843f2a49255358c7c90989be7",
-           x86_64_linux: "2fc0669c403c5781819b4fdcfbbb58e1ac6df70c5b9b2227fd9eb8170a1d7346"
+    sha256 arm64_linux:  "a8644af8e915c3d5dc08bdb0e438e03100a29f3ee1f5e9f034a0ef2c35d1f5dc",
+           x86_64_linux: "5d798727f729e579f52d048f94aef64264c1f0c6038fbfab31a522f5835847e2"
     "sk"
   end
   language "skr" do
-    sha256 arm64_linux:  "4cbd076e9f8b6af08d332ebf1a23f6a036c319198fe2c58118e0c5523671e66d",
-           x86_64_linux: "56eb6fb5c917c1021801215a995efdc8968dc9eff4b9f5cfd10caab1821e2314"
+    sha256 arm64_linux:  "df01f7ef949cae5b523ebf8c51c5bbc51c2a3495bcf908cc261ee6c6ed18f4cc",
+           x86_64_linux: "03658984af551d8cae7c9e658a5d6ae9ac1099ed74da93e8e5b57f9ed18f047f"
     "skr"
   end
   language "sl" do
-    sha256 arm64_linux:  "aa6b5972168b8ca46c3d788667b477beaa74d943399d0e271fa40b7726fbd0b3",
-           x86_64_linux: "cd06c424bb2b4d374c148f384c6b88b1993ccaf2a6515c8758996c9d4a1ad65d"
+    sha256 arm64_linux:  "010d347145e6a98c33a7af8e96faa495981d175efe7136b793d38e384fff3517",
+           x86_64_linux: "fc7eaec892b6247a861291ce490dcefe8c7a366135539496b5ea2cb9501957aa"
     "sl"
   end
   language "son" do
-    sha256 arm64_linux:  "87bdc0fd58cc24c739efd34aa46d1aca9455efc4434d54ab7367ea677be6e7f4",
-           x86_64_linux: "798811866e3d7b2a0555fd47f882e561b54bb2931399eb3cdcc68a4c689e8369"
+    sha256 arm64_linux:  "0f5418d53e830e1d5468705808b1710213cb35f891b2d16295eddab8a2a98e7e",
+           x86_64_linux: "0563634ac245fd7566b311bf6eb907a1d4fd6508fbe7c6f85fa07a7bbfa01746"
     "son"
   end
   language "sq" do
-    sha256 arm64_linux:  "d7d0fb34ff81898eb3bbcf967a59a47d6cd1be1544310786e0afafe8dc833db3",
-           x86_64_linux: "693c0cfdeb2b66cd5244d8498cf9f5d50e0387ade40289b2f897607551162c0f"
+    sha256 arm64_linux:  "7f608a4bd46709fad83684e77d275549819d1fd4912b575b04f376eda6b774f4",
+           x86_64_linux: "7e84c84321f037424469b93b02428facc1272d912b23f171eaf23911054ccae9"
     "sq"
   end
   language "sr" do
-    sha256 arm64_linux:  "59c984c630bc49ca75634f6cbc917af31203a4129cf0de7eedc54a7e7fe113aa",
-           x86_64_linux: "86e9df6b833ee8d5ceabf23fb49b4e6022e383c0e1a37e71ae02452d938d2325"
+    sha256 arm64_linux:  "faac85801b063947644e7e2303b8a1626c50d7a57b1eb10c03fbb080764eb55f",
+           x86_64_linux: "d67f7a10245e509f3b78eae9601f5a75c4711074aeb3885a31c760d82936a710"
     "sr"
   end
   language "sv" do
-    sha256 arm64_linux:  "5d2a9c805a29c2d88fa623b2d544fb0caf08fc41a8cd59a3f64b4c7ca96b329b",
-           x86_64_linux: "522023ccb2dd4bc097df6517c8c91cd3a2c9d70417e852ce93e34fa3e505af6a"
+    sha256 arm64_linux:  "6bbeb8a46f5c01bfbbf80159dd70f58bbb0eb89b90ebc75ea443fe79165a2480",
+           x86_64_linux: "80427225421ca5486c247c0e1a370f9a12d9a628d0fba7083109d53bf728eaca"
     "sv-SE"
   end
   language "szl" do
-    sha256 arm64_linux:  "08d1b35406c1a890095c30100ead51cfe1d7e527a69b8d9a9d89310c2013008d",
-           x86_64_linux: "c33cdb7c6ba7bf5d44c2c738890e554b6638e5574ea0631d68c411e607e80a0c"
+    sha256 arm64_linux:  "a55dcebc8aea1c29fb3b3c8d47d23cd74ba1de2edc1c56620c8dd8ebe99a6f8c",
+           x86_64_linux: "4b2b1e67a083173d59c678ca22dee0f58e0e311572c3e97d00c7c5d08e1c6a40"
     "szl"
   end
   language "ta" do
-    sha256 arm64_linux:  "b138f3ebe4f52744b10446914bfe101c2337dbf515a97a60be1ea37c2cce31bd",
-           x86_64_linux: "2e15689dc3c39566a82498ce159cfba108a77dfeb08a25d3f8897f6e23cdbbfb"
+    sha256 arm64_linux:  "bb232f346ae6b01230aa527ea0959f8a4b6a8a26850967babac39350d859fe7a",
+           x86_64_linux: "a5348bc9c86082f835f70129e318870025f5556a417a10aea84736f945e39296"
     "ta"
   end
   language "te" do
-    sha256 arm64_linux:  "3feb2d9f53596e09f6f690876848ffff8422f39132889819fab06168b3fca853",
-           x86_64_linux: "a3b2b78f0a14fec96aa69569ef755cf496accb03ad8d64641715676a171fd653"
+    sha256 arm64_linux:  "3efb62073191bcf0988733d25728c77883a1cdf24584b584db9db585b2ab90fb",
+           x86_64_linux: "456e2f3e5fae0054ef469566086bc545130a4bd9d5211286672c35721ac7b3ee"
     "te"
   end
   language "tg" do
-    sha256 arm64_linux:  "1f27695558f3f6744a129d32f639047693ce5634bf1e8033c20fe10167d17fb1",
-           x86_64_linux: "d2fdf5d3b5fb51d13e0f196afae7d6a4dd7584ed3525abd08b29746a2df60192"
+    sha256 arm64_linux:  "dba3b5a6e95c52c5c80c2887eb8525efa348f1b4ae42dbc2079033f172ce1c9e",
+           x86_64_linux: "db7d1dc1672a726b9905d5f5a509cd013d2e99ae6f4db4ae068b380f46a2f364"
     "tg"
   end
   language "th" do
-    sha256 arm64_linux:  "79a22eebbff4fc66c00a06875e1156522a3581ce57cfa4f00f6a4502ea97adcc",
-           x86_64_linux: "7549ce1c70343237e253344131100e174086bf9cb1d3a7b78ff9667c0650ba71"
+    sha256 arm64_linux:  "d7be9c00fc4cbe5055c1dc04fcc77220fed43d706b8832f2d84b33847ec1ee45",
+           x86_64_linux: "c77091661a6188e1531f796cc7cd9f1d1816e6c0df2c6536db1473bab7e5b20c"
     "th"
   end
   language "tl" do
-    sha256 arm64_linux:  "35726ff63fb86ed9f1ba3ff988d90c783727e4a7eee057990e8704779ded55cb",
-           x86_64_linux: "73a328e0cba6d91beab27aada9c56e63da26cff197669b4a11af6c5342f4076a"
+    sha256 arm64_linux:  "3f9ff53ebe828c5d45ed389ac0555593c6d6267e06aed55d58ac9928945bc44b",
+           x86_64_linux: "0077f230d58dfcae90e07db3aae317d731e905ade503da2f21949d74f4d44bf3"
     "tl"
   end
   language "tr" do
-    sha256 arm64_linux:  "b5ee82b37422343ed13d13c137c3024d76d7e5ffb52e966fecadac8463961422",
-           x86_64_linux: "be32115ea92f759f58cdedf4de1e4516b336f79d7e6eb95ad738d29e9c8a681d"
+    sha256 arm64_linux:  "b2c3ce1adb2b852202541473af690b076f5770f0a9af680bbde225cc92700455",
+           x86_64_linux: "41ab7f93b4ed74a496d5a4bb66b3cc3b110b4405a638fcea1a7c4fee1d1722f8"
     "tr"
   end
   language "trs" do
-    sha256 arm64_linux:  "dbf1e972764ceda1cc6980a90c2c1d07ef1482a6e5ba856c6fd7f25fab124de7",
-           x86_64_linux: "873ac49e4b43ed24daa3ded57bb38aab67b526bf7edb54325113592ad057fed0"
+    sha256 arm64_linux:  "5e243883dc75b35224c5bab9d9162005115cc81d8bfcaa19248b2fe2f3679eff",
+           x86_64_linux: "2151a2c83ea5d2d77f06dd31a9e7fb43309d88d298f64fb3e50ae439306efe8c"
     "trs"
   end
   language "uk" do
-    sha256 arm64_linux:  "1854003cb0b83b2344a009996120843b624fe4bb5346545146bcf806fafd7873",
-           x86_64_linux: "a62b045ec20ad00d56f685c13d42f5b7913e3a2dc5fd09ecef21fa8e7b8d5bff"
+    sha256 arm64_linux:  "890afec90acc415c68e6de8e8b8d7419f16a8c14df9afc7723ecbf0e3c0d5c1e",
+           x86_64_linux: "d9eec6f9e7b454bb870c8d20752d95d4408164f0ffd34ebbaee699c454b6e741"
     "uk"
   end
   language "ur" do
-    sha256 arm64_linux:  "555bd7b6e7fe8805a8bbf047625e339dea06b0d63e479dccb086ef55120480fc",
-           x86_64_linux: "b024b02230c5ab31f0e53919013084360f3998c6bf7784f304e2760cc6216bfb"
+    sha256 arm64_linux:  "36a219e3dd3796ec1e58d23451b721e33e2f697cec5385d33bdac5aaa12f583d",
+           x86_64_linux: "20478fb563cbcada43e78c8d88806c3cc14d40130ced57c79789b933df44b138"
     "ur"
   end
   language "uz" do
-    sha256 arm64_linux:  "9a446884104743c1da62ae39d38644aad2637289ea5c81f583793b4191bd15ac",
-           x86_64_linux: "e1d8a4ab836321b178738eff7d3c0675c9868b943c9f1dc25d76caafa01ee35b"
+    sha256 arm64_linux:  "eb5884c8dbbb121689ea677cf22a0c2928836672cfdc6e61b44b7547e8aa94e2",
+           x86_64_linux: "8408b62b440774d75adc0aa7e395375381b6fa588a23576398fea3e320a62718"
     "uz"
   end
   language "vi" do
-    sha256 arm64_linux:  "c38296b960acbaa71b597d7f0eb9cfbc1a555aa08c3ee24c29b9cb283fe21ed4",
-           x86_64_linux: "1e15ef19942f96ae83ff93bfdf5e4aace9715e731b2762812e4bb916c8dfd8aa"
+    sha256 arm64_linux:  "8399e8cba1233299433259f7f866a14f6a87656328db4dc47ee85613b099072e",
+           x86_64_linux: "fded5ce6e78b5b538ca4d9bde0a9c6be57d41e01c31cb20d952623d3119474d4"
     "vi"
   end
   language "xh" do
-    sha256 arm64_linux:  "a29421a07a4f2e8eb8ab3ec73f4f75325b935cf974a16e8a2c5c07573d4a0924",
-           x86_64_linux: "850839f7991f1e5e6d30304c17c4c2329ec362b8d09e925e342dac8452d3e93b"
+    sha256 arm64_linux:  "dec05c72e07cfcaa48a4d8bfe9b2145c05143fe7705cdf4442c6216d5019d6d4",
+           x86_64_linux: "0a76c3a17327787a8ec83686234cc506a595400b1ce2bad13a81ade3120a51c5"
     "xh"
   end
   language "zh-TW" do
-    sha256 arm64_linux:  "6c6f2ef70b534eb1b91c7efd9a43d63a06b8b9d2d005d6aa499ef834df2f2627",
-           x86_64_linux: "f6bce549c437b68c36d4c3530c3c5d69cf09fd1a0950349376856120aba9574a"
+    sha256 arm64_linux:  "5fb1f24e29e66b97a0dc4e452b6769fed710587e421e064d5c3a6826cd7158d1",
+           x86_64_linux: "e7b10948ef478f1b9e38f739032c4c7de18193b03ae807c92958766c2c2f6ac2"
     "zh-TW"
   end
   language "zh" do
-    sha256 arm64_linux:  "5fe65ed24bf02d0a46a78a814548da8e7f6340eecf410ff4607bbd3f0e4a5096",
-           x86_64_linux: "c4671c26b5f9e639f7365fcc884f1a0d82fb6baa7daf9ac84888361c24baf9d3"
+    sha256 arm64_linux:  "0c9bf23468c6f328a82fa42130593818077ff8e5cae370fa91087c72f010c120",
+           x86_64_linux: "50ea2873469999c7e5a4d1d93f8785c1a3cf98a6a922672f690a52bc3cd3b618"
     "zh-CN"
   end
 
