@@ -2,8 +2,8 @@ cask "ventoy-linux" do
   arch arm: "aarch64", intel: "x86_64"
   os linux: "linux"
 
-  version "1.1.18"
-  sha256 "d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54"
+  version "1.1.19"
+  sha256 "7eaa775fc5ecaef75ee81b5f0e98c976560db8e1d4032190ea8d70144da1e4a9"
 
   url "https://github.com/ventoy/Ventoy/releases/download/v#{version}/ventoy-#{version}-linux.tar.gz"
   name "Ventoy"
