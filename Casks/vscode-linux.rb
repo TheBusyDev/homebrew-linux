@@ -2,9 +2,9 @@ cask "vscode-linux" do
   arch arm: "arm64", intel: "x64"
   os linux: "linux"
 
-  version "1.148.0,661626d0e72f97806550790a98fb87116c9db825"
-  sha256 arm64_linux:  "fb3dddbe4eae3561c50c8ac13b5e99b85815b8a3e53c7212d1c8c116d0e4e97e",
-         x86_64_linux: "7acdaf01a1d7a27c55828156ec3fdbe75b8e0809070fecd10de022c4982a0f16"
+  version "1.150.0,c1c08d4bc39acf595a956a93846b9cd257d466af"
+  sha256 arm64_linux:  "5aba3c2d13be3700f0b69e33468d63b9be8eccd1e23b5b7d4dcb3162389b1858",
+         x86_64_linux: "eec9b2fef7f202ea964c29f4ad27a0925f5980e4b9932207a6555cd875661105"
 
   url "https://update.code.visualstudio.com/commit:#{version.csv.second}/linux-#{arch}/stable"
   name "Microsoft Visual Studio Code"
