@@ -48,7 +48,7 @@ then
   echo "==> Fixing style of scripts..."
   shellcheck --rcfile=".shellcheckrc" --format=diff "${scripts[@]}" \
     | git apply --allow-empty
-  ./scripts/_shfmt.sh --write "${scripts[@]}"
+  shfmt --write "${scripts[@]}"
 
   exit 0
 fi
@@ -59,7 +59,7 @@ echo "==> Checking style of casks..."
 brew style --casks "${casks[@]}" || success=false
 echo "==> Checking style of scripts..."
 shellcheck --rcfile=".shellcheckrc" "${scripts[@]}" || success=false
-./scripts/_shfmt.sh "${scripts[@]}" || success=false
+shfmt --diff "${scripts[@]}" || success=false
 
 echo "==> Auditing formulae..."
 brew audit --formulae --strict "${formulae[@]}" || success=false

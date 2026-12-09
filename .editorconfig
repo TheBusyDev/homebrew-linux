@@ -5,10 +5,11 @@ root = true
 indent_style = space
 indent_size  = 2
 
-shell_variant      = bash
-binary_next_line   = true
-switch_case_indent = true
-space_redirects    = true
+shell_variant    = bash
+binary_next_line = true
+block_next_line  = true
+case_indent      = true
+space_redirects  = true
 
 end_of_line              = lf
 charset                  = utf-8
