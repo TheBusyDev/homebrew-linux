@@ -27,6 +27,7 @@ readonly __ENV_SH=1
 
 # Apply shell options.
 set -euo pipefail
+shopt -s inherit_errexit
 
 # Environment variables.
 export TAP_NAME="${TAP_NAME:-"thebusydev/linux"}"
