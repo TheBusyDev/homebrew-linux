@@ -57,3 +57,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_NUMBERS: ${{ steps.brew-bump.outputs.pr-numbers }}
         run: ./scripts/approve.sh "${PR_NUMBERS}"
+
+      - name: Upload logs
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: brew-logs
+          path: ~/.cache/Homebrew/Logs/

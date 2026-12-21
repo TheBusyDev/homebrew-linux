@@ -49,3 +49,10 @@ jobs:
         env:
           TAP_NAME: ${{ steps.set-up-homebrew.outputs.tap-name }}
         run: ./scripts/install_formulae_and_casks.sh
+
+      - name: Upload logs
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: brew-logs
+          path: ~/.cache/Homebrew/Logs/
