@@ -2,9 +2,9 @@ cask "wordcraft-linux" do
   arch arm: "aarch64", intel: "x86_64"
   os linux: "linux"
 
-  version "0.21.0"
-  sha256 arm64_linux:  "ccc5fe7b0b705c13dd7ab136f16a62689f58a7abbd85f3f98da9735488b3b0be",
-         x86_64_linux: "c2528a92a18eed37bd19439323cf86fb67d05088b5c9ef925a5105c2e9b5dde7"
+  version "0.22.0"
+  sha256 arm64_linux:  "dd4889b9b2feeea6515319d38c1a5137030a5fa758e5cd7c9fed003fed7353da",
+         x86_64_linux: "44e619c10939af38dc94b10a5092f3d427899b1dafad6119a5b82aea800d6293"
 
   url "https://github.com/storytold/wordcraft/releases/download/v#{version}/wordcraft-#{version}-linux-#{arch}.tar.gz"
   name "WordCraft"
