@@ -2,9 +2,9 @@ cask "msedit-linux" do
   arch arm: "aarch64", intel: "x86_64"
   os linux: "linux"
 
-  version "2.0.0"
-  sha256 arm64_linux:  "b39f0b128d29d4c00f32a416c515f2c7758e0ec8d7457ee10b948e7b76636da4",
-         x86_64_linux: "7854d477e73e7b94cd02f35959eea778a4d8408f6ffc657644ae1a715124786c"
+  version "2.1.0"
+  sha256 arm64_linux:  "ae57ff900192df707605bb7a3d2f8d99a3c190298616b88c75992f2c35eb550e",
+         x86_64_linux: "2dcc47c60c4abfea0bc341a589340814253e08a5a58b886e11a20f5e9264a9d9"
 
   url "https://github.com/microsoft/edit/releases/download/v#{version}/edit-#{version}-#{arch}-linux-gnu.tar.gz"
   name "Microsoft Edit"
